@@ -52,3 +52,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+Mature tree shapes: tevy (iruizsalinas), fixed v1 Plane Tree and European Beech, CC0 1.0. Converted from published GLB geometry and original material mips, no hot-link. https://tevy.dev/models/plane-tree ; https://tevy.dev/models/european-beech ; https://creativecommons.org/publicdomain/zero/1.0/ . Fitted generic shapes do not identify campus species.
