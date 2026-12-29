@@ -63,6 +63,14 @@ Mature tree shapes: tevy (iruizsalinas), fixed v1 Plane Tree and European Beech,
 
 739: Ginkgo biloba feuilles 2.JPG, Dinkum, CC0 1.0, https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_feuilles_2.JPG ; two real photographed blades adapted to small leaf branches with alpha mips. Existing authored Mingde Ginkgo row model and roots retained.
 
+760: tevy (iruizsalinas), Norway Spruce v1 LOD1, CC0 1.0, https://tevy.dev/models/norway-spruce ; true conifer morphology analogue for a documented mixed campus woodland, not species or plant inventory identification. Original root and route data retained.
+
+R20/R21: layered leaf-cluster and transparent boundary crown proxy from MIT TreeGen authored leaf-cloud conservative hull and CC0 Tevy european-beech photo branches (same 721 asset). Representative morphology, not measured campus species or crown inventory.
+
+R17 photographed clear daylight sky: Poly Haven Kloppenheim 03 (Pure Sky), Greg Zaal, Jarod Guest, CC0 1.0, https://polyhaven.com/a/kloppenheim_03_puresky ; https://polyhaven.com/license . Representative photographic sky, not Henan campus imagery. No live API or hotlinks.
+
+R15 Longzihu north planting bed soil blend: Park Dirt, Christopher Melani, Poly Haven CC0 1.0, https://polyhaven.com/a/park_dirt ; https://polyhaven.com/license . Photographic albedo/roughness/normal maps, representative soil, no campus photo or new access.
+
 757 Longzihu authored surface finish, verified CC0 photo interior micro-grain: Poly Haven brick_wall_08, Amal Kumar, https://polyhaven.com/a/brick_wall_08 ; granite_tile_03, Charlotte Baglioni, https://polyhaven.com/a/granite_tile_03 ; roof_09, Rob Tuytel, https://polyhaven.com/a/roof_09 ; https://polyhaven.com/license . High-pass photo interior grain and normal residual only; authored Chinese ceramic rib/brick/paving physical proxy, no campus photographs or actual installed exact product claim.
 
 758 public Longzihu extension: map geometry derived from OpenStreetMap contributors under ODbL 1.0; derived database downloadable in the scene map panel. Real model-rendered preview; no private reference photographs. Current actual open status may vary.
