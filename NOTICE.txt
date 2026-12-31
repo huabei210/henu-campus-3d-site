@@ -75,4 +75,8 @@ R15 Longzihu north planting bed soil blend: Park Dirt, Christopher Melani, Poly 
 
 R99 shared road / paving role photographic aggregate, Poly Haven CC0 1.0: asphalt_01, Charlotte Baglioni (photography), Dario Barresi (processing), https://polyhaven.com/a/asphalt_01 ; concrete_floor_01, Rob Tuytel, https://polyhaven.com/a/concrete_floor_01 ; https://polyhaven.com/license . Derived medium-scale achromatic albedo, GL normal and relative roughness; material proxies, not surveyed campus surfaces. No private location photographs.
 
+R187 clipped garden hedge: tevy (iruizsalinas), Clipped Hedge Straight v1 LOD1, CC0 1.0. Original mesh and original embedded material mips converted offline; generic fitted hedge segments are not measured plants or species. https://tevy.dev/models/clipped-hedge-straight ; https://creativecommons.org/publicdomain/zero/1.0/ . Central garden form and low curb are evidence-constrained approximations, original navigation restrictions unchanged. No campus reference photography embedded.
+
+R177 neutral bark detail analogue: Poly Haven Bark Willow, Dimitrios Savva (photography), Dario Barresi (processing), CC0 1.0, https://polyhaven.com/a/bark_willow ; https://polyhaven.com/license ; existing 1m 737 diffuse and GL normal source, neutral linear luminance and real XYZ normal packed at 256px. Not a species claim; original campus stem geometry retained.
+
 758 public Longzihu extension: map geometry derived from OpenStreetMap contributors under ODbL 1.0; derived database downloadable in the scene map panel. Real model-rendered preview; no private reference photographs. Current actual open status may vary.
