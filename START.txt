@@ -1,3 +1,1 @@
-回到河大 · 河南大学校园 3D 漫游
-GitHub Pages 静态发布候选版 768 R32，明伦、金明、郑州龙子湖。请通过 HTTPS 访问 index.html。
-版权与数据署名见 NOTICE.txt 和站内资料。
+【本版仅用于 HTTPS 网站】把 public 目录中的全部文件部署为同一版本，不能只上传 index.html。使用外层 README-Workers.txt 和 verify-site.py 检查。

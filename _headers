@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+
+/engine/*
+  Content-Type: application/javascript; charset=utf-8
+
+/assets/*
+  Content-Type: application/javascript; charset=utf-8
+
+/maps/*
+  Content-Type: application/javascript; charset=utf-8
+
+/textures/*
+  Content-Type: application/javascript; charset=utf-8
